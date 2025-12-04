@@ -1,0 +1,17 @@
+
+            
+                if (!window.odoo) {
+                    window.odoo = {};
+                }
+                odoo.__session_info__ = odoo.__session_info__ || {
+                    websocket_worker_version: "saas-18.3-7"
+                }
+                odoo.__session_info__ = Object.assign(odoo.__session_info__, {
+                    livechatData: {
+                        isAvailable: false,
+                        serverUrl: "https://nationmail.odoo.com",
+                        options: {},
+                    },
+                    test_mode: false,
+                });
+            
